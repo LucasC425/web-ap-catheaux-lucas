@@ -4,12 +4,24 @@
 <head>
     <meta charset="UTF-8">
     <title>Compétition e-sport</title>
+    <style>
+        .cachee {
+            display: none;
+        }
+    </style>
 </head>
+<script src="script.js"></script>
 
 <body>
-    <h1 id="titre-page">Tableau de bord de la compétition</h1>
-    <p>Cette page affichera bientôt les informations des équipes et des joueurs.</p>
-    <script src="script.js"></script>
+    <h1>Tableau de bord de la compétition</h1>
+    <p>Équipe : Nova Sentinels</p>
+    <button type="button" id="bouton-details">Afficher les joueurs</button>
+    <div id="details-equipe" class="cachee">
+        <p>Nyx — Duelliste</p>
+        <p>Marlow — Support</p>
+        <p>Grim — Sentinelle</p>
+        <p>Vex — Initiateur</p>
+    </div>
 </body>
 
 </html>

@@ -1,6 +1,12 @@
-const titre = document.querySelector("h1");
+const bouton = document.querySelector('#bouton-details');
+const details = document.querySelector('#details-equipe');
 
-titre.textContent = "Nova Sentinels vs Iron Phoenix";
-titre.classList.add("titre-modifie");
+bouton.addEventListener('click', function () {
+    details.classList.toggle('cachee');
 
-console.log(titre.outerHTML);
+    if (details.classList.contains('cachee')) {
+        bouton.textContent = 'Afficher les joueurs';
+    } else {
+        bouton.textContent = 'Masquer les joueurs';
+    }
+});
