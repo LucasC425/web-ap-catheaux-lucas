@@ -5,23 +5,15 @@ if (isset($_POST['pseudo']) && !empty($_POST['pseudo'])) {
 } else {
     $messageAccueil = '';
 }
+
+$titrePage = 'Inscription';
+include 'entete.php';
 ?>
-<!DOCTYPE html>
-<html lang="fr">
-
-<head>
-    <meta charset="UTF-8">
-    <title>Inscription</title>
-</head>
-
-<body>
-    <h1>Rejoindre la compétition</h1>
-    <?php echo $messageAccueil; ?>
-    <form method="post" action="inscription.php">
-        <label for="pseudo">Choisir un pseudo :</label>
-        <input type="text" id="pseudo" name="pseudo" required>
-        <button type="submit">Valider</button>
-    </form>
-</body>
-
-</html>
+<h1>Rejoindre la compétition</h1>
+<?php echo $messageAccueil; ?>
+<form method="post" action="inscription.php">
+    <label for="pseudo">Choisir un pseudo :</label>
+    <input type="text" id="pseudo" name="pseudo" required>
+    <button type="submit">Valider</button>
+</form>
+<?php include 'pied.php'; ?>
